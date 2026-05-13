@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RPM23/RPM23.csproj" />
+  <Project Path="StoreApp/StoreApp.csproj" />
+</Solution>
